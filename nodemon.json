@@ -1,0 +1,15 @@
+{
+  "watch": ["server/"],
+  "ext": "js,json",
+  "ignore": [
+    "client/",
+    "node_modules/",
+    "*.md",
+    "*.json",
+    "*.bat",
+    "*.ps1"
+  ],
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
